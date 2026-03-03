@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cool Beans Tangkak | Air Soya Premium</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+font-family:'Poppins',sans-serif;
+background:#f4fff6;
+color:#333;
+scroll-behavior:smooth;
+}
+
+header{
+background:linear-gradient(135deg,#1b5e20,#43a047);
+color:white;
+padding:80px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:42px;
+font-weight:700;
+}
+
+header p{
+margin-top:10px;
+font-size:18px;
+}
+
+.btn{
+display:inline-block;
+background:#ffd600;
+color:#000;
+padding:15px 30px;
+margin-top:25px;
+border-radius:50px;
+text-decoration:none;
+font-weight:600;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#ffb300;
+transform:scale(1.05);
+}
+
+section{
+padding:70px 20px;
+max-width:1200px;
+margin:auto;
+}
+
+h2{
+text-align:center;
+margin-bottom:40px;
+font-size:30px;
+color:#1b5e20;
+}
+
+.menu{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:230px;
+object-fit:cover;
+}
+
+.card h3{
+margin:15px;
+color:#2e7d32;
+}
+
+.card p{
+margin:0 15px 20px;
+}
+
+.highlight{
+background:#e8f5e9;
+padding:50px;
+border-radius:20px;
+text-align:center;
+}
+
+.testimoni{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.review{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+footer{
+background:#1b5e20;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+.whatsapp-float{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 18px;
+border-radius:50px;
+font-weight:600;
+text-decoration:none;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+.whatsapp-float:hover{
+background:#1ebe5d;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Cool Beans Tangkak</h1>
+<p>Air Soya & Taufufa Fresh Setiap Hari</p>
+<a class="btn" href="https://wa.me/60124560609">Order Sekarang</a>
+</header>
+
+<section>
+<h2>Menu Popular 🔥</h2>
+<div class="menu">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1604908177079-89f6c2f7f4a5">
+<h3>Air Soya Fresh – RM4</h3>
+<p>Dibuat fresh setiap hari. Manis sederhana & menyegarkan.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1625944525903-7d4e9d8b0bb8">
+<h3>Taufufa Lembut – RM4</h3>
+<p>Lembut cair di mulut dengan gula melaka premium.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1589308078054-8320f2d0d63e">
+<h3>Air Cincau Special – RM5</h3>
+<p>Minuman sejuk sesuai cuaca panas Tangkak.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<div class="highlight">
+<h2>Kenapa Pilih Kami?</h2>
+<p>
+✅ 100% Fresh Setiap Hari<br><br>
+✅ Tanpa Bahan Pengawet<br><br>
+✅ Harga Mampu Milik<br><br>
+✅ Ramai Repeat Customer
+</p>
+<br>
+<a class="btn" href="https://wa.me/60124560609">Tempah Sekarang</a>
+</div>
+</section>
+
+<section>
+<h2>Apa Kata Customer ⭐</h2>
+<div class="testimoni">
+
+<div class="review">
+⭐⭐⭐⭐⭐  
+“Air soya dia memang padu! Tak terlalu manis, ngam sangat.”
+</div>
+
+<div class="review">
+⭐⭐⭐⭐⭐  
+“Taufufa paling lembut saya pernah rasa dekat Tangkak!”
+</div>
+
+<div class="review">
+⭐⭐⭐⭐⭐  
+“Family saya repeat order tiap minggu.”
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Lokasi Kami 📍</h2>
+<div style="text-align:center;">
+<iframe 
+src="https://www.google.com/maps?q=Tangkak%20Johor&output=embed" 
+width="100%" 
+height="350" 
+style="border:0;border-radius:15px;" 
+allowfullscreen>
+</iframe>
+</div>
+</section>
+
+<footer>
+© 2026 Cool Beans Tangkak | Fresh Soya Every Day
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/60124560609">
+WhatsApp Order
+</a>
+
+</body>
+</html>
